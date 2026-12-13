@@ -98,27 +98,25 @@
 
 <img src="assets/divider.svg" width="100%"/>
 
-<img src="assets/section-05.svg" width="100%" alt="05 Arcade"/>
+<img src="assets/section-05.svg" width="100%" alt="05 Arcade: Neural Defender"/>
 
 <!-- GAME:START -->
 
 <p align="center">
-  <img src="assets/game-board.svg" width="100%" alt="Rock Paper Scissors scoreboard: humans vs Hidayat's AI"/>
+  <a href="https://hidayatullahsattarkhail.github.io/Hidayatullahsattarkhail/"><img src="assets/arcade-teaser.svg" width="100%" alt="Neural Defender: an arcade shooter you can play in the browser"/></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Hidayatullahsattarkhail/Hidayatullahsattarkhail/issues/new?title=rps%7Crock&body=Just+click+the+green+%22Create%22+button+below+to+throw+rock.+The+AI+answers+in+about+a+minute+%F0%9F%A4%96"><img src="assets/game-btn-rock.svg" width="30%" alt="Play rock"/></a>
-  <a href="https://github.com/Hidayatullahsattarkhail/Hidayatullahsattarkhail/issues/new?title=rps%7Cpaper&body=Just+click+the+green+%22Create%22+button+below+to+throw+paper.+The+AI+answers+in+about+a+minute+%F0%9F%A4%96"><img src="assets/game-btn-paper.svg" width="30%" alt="Play paper"/></a>
-  <a href="https://github.com/Hidayatullahsattarkhail/Hidayatullahsattarkhail/issues/new?title=rps%7Cscissors&body=Just+click+the+green+%22Create%22+button+below+to+throw+scissors.+The+AI+answers+in+about+a+minute+%F0%9F%A4%96"><img src="assets/game-btn-scissors.svg" width="30%" alt="Play scissors"/></a>
+  <a href="https://hidayatullahsattarkhail.github.io/Hidayatullahsattarkhail/"><img src="assets/arcade-play.svg" width="46%" alt="Play Neural Defender now"/></a>
 </p>
 
-<p align="center"><sub>Pick a move, then press <b>Create</b> on the page that opens. A GitHub Action plays the AI's move, replies with the result and updates this scoreboard. Needs a GitHub account.</sub></p>
+<p align="center"><sub>Anyone can play, no account needed. Works with keyboard, mouse or touch. Want your name below? Hit <b>Post to leaderboard</b> after a game (needs a GitHub account).</sub></p>
 
 <details>
-<summary><b>🏆 Leaderboard</b></summary>
+<summary><b>🏆 Neural Defender leaderboard</b></summary>
 <br/>
 
-_No champions yet. The leaderboard is waiting for you._
+_No scores yet. Be the first name on the board._
 
 </details>
 

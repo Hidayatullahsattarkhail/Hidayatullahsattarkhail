@@ -25,7 +25,7 @@ for num, t, s, c in [("01", "WHOAMI", "// the human behind the commits", extras.
                      ("02", "FEATURED WORK", "// research, products and experiments", extras.PINK),
                      ("03", "TECH UNIVERSE", "// tools orbiting my daily work", extras.VIOLET),
                      ("04", "GITHUB ANALYTICS", "// live numbers, auto-updated", extras.GREEN),
-                     ("05", "ARCADE", "// beat my AI at rock, paper, scissors", extras.PINK),
+                     ("05", "ARCADE", "// my game, playable by anyone, right in the browser", extras.PINK),
                      ("06", "CONNECT", "// research, internships and freelance", extras.AMBER)]:
     open(f"{A}/section-{num}.svg", "w", encoding="utf-8").write(extras.section(num, t, s, c))
 
