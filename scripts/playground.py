@@ -53,7 +53,7 @@ def box(x0, y0, z0, x1, y1, z1):
 
 
 def monogram_stl():
-    """'HU' letters standing on a rounded-ish base with a small 'AI chip' on top."""
+    """'HU' letters standing on a base plate."""
     D = 4  # letter depth
     parts = [
         # base plate
@@ -62,8 +62,6 @@ def monogram_stl():
         (0, 0, 0, 3, D, 14), (8, 0, 0, 11, D, 14), (3, 0, 5.5, 8, D, 8.5),
         # U
         (13, 0, 3, 16, D, 14), (21, 0, 3, 24, D, 14), (13, 0, 0, 24, D, 3),
-        # chip with pins on the H crossbar
-        (9.5, 0.5, 14, 14.5, D - 0.5, 15.5),
     ]
     facets = [f for p in parts for f in box(*p)]
     return "solid hidayat_monogram\n" + "\n".join(facets) + "\nendsolid hidayat_monogram"
