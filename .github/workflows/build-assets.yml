@@ -23,8 +23,8 @@ jobs:
         run: python scripts/build.py
       - name: Commit changes
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "HIDAYAT ULLAH"
+          git config user.email "hidayatullahsattarkhail@gmail.com"
           git add assets README.md
           git diff --cached --quiet || git commit -m "chore: rebuild profile assets and daily board"
           git push
