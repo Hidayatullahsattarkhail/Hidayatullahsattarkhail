@@ -140,7 +140,7 @@
 
 <!-- RECENT:START -->
 <p align="center">
-  <a href="https://github.com/Hidayatullahsattarkhail?tab=repositories"><img src="assets/recent.svg" width="100%" alt="Recently updated repositories: sctrel-website, chest-xray-pneumonia-classifier, os-algorithm-visualizer, clinic-management-system, Sattarkhail"/></a>
+  <a href="https://github.com/Hidayatullahsattarkhail?tab=repositories"><img src="assets/recent.svg" width="100%" alt="Recently updated repositories: pactflow-pk, sctrel-website, chest-xray-pneumonia-classifier, os-algorithm-visualizer, clinic-management-system"/></a>
 </p>
 <!-- RECENT:END -->
 
