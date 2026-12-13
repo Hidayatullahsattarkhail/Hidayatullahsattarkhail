@@ -14,11 +14,26 @@
 
 <p align="center">
   <a href="https://sattarkhail.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-sattarkhail.netlify.app-00f5ff?style=for-the-badge&logo=netlify&logoColor=white&labelColor=0a0f1e"/></a>
-  <a href="https://www.linkedin.com/in/hidayat-ullah-b77b3a283"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0f1e"/></a>
+  <a href="https://www.linkedin.com/in/hidayatullah-sattarkhail-b77b3a283"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0f1e"/></a>
   <a href="https://huggingface.co/hidayatullah099"><img src="https://img.shields.io/badge/Hugging_Face-hidayatullah099-FFD21E?style=for-the-badge&logo=huggingface&logoColor=FFD21E&labelColor=0a0f1e"/></a>
+  <a href="https://www.researchgate.net/profile/Hidayat-Sattarkhail"><img src="https://img.shields.io/badge/ResearchGate-Hidayat_Sattarkhail-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white&labelColor=0a0f1e"/></a>
   <a href="mailto:hidayatullahsattarkhail@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-ff2bd6?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0f1e"/></a>
   <img src="https://komarev.com/ghpvc/?username=hidayatullahsattarkhail&style=for-the-badge&color=7b2fff&label=PROFILE+VIEWS&labelColor=0a0f1e"/>
 </p>
+
+<p align="center">
+  <b>AI engineer and BS Artificial Intelligence student at PAF-IAST</b>, focused on medical imaging and applied deep learning.<br/>
+  AI Research Intern at the Sino-Pak Center for AI · two live AI demos on Hugging Face · open to internships, research and freelance · Pakistan (UTC+5)
+</p>
+
+<!-- HIGHLIGHTS:START -->
+<p align="center">
+  <img src="https://img.shields.io/badge/2-live_AI_demos-00f5ff?style=for-the-badge&labelColor=0a0f1e"/>
+  <img src="https://img.shields.io/badge/1-research_project-7b2fff?style=for-the-badge&labelColor=0a0f1e"/>
+  <img src="https://img.shields.io/badge/7-projects_shipped-00ff88?style=for-the-badge&labelColor=0a0f1e"/>
+  <img src="https://img.shields.io/badge/3-in_progress-ffb020?style=for-the-badge&labelColor=0a0f1e"/>
+</p>
+<!-- HIGHLIGHTS:END -->
 
 <img src="assets/divider.svg" width="100%"/>
 
@@ -30,7 +45,15 @@
 
 <img src="assets/divider.svg" width="100%"/>
 
-<img src="assets/section-02.svg" width="100%" alt="02 Featured work"/>
+<img src="assets/section-02.svg" width="100%" alt="02 Experience"/>
+
+<p align="center">
+  <img src="assets/experience.svg" width="100%" alt="Experience: AI Research Intern at Sino-Pak Center for AI, Website Developer at DesignClinicpk, Graphic Design Intern at ASET; leadership at Hult Prize, IEEE Student Branch, Volleyball Society, PAMUN and Sports Society"/>
+</p>
+
+<img src="assets/divider.svg" width="100%"/>
+
+<img src="assets/section-03.svg" width="100%" alt="03 Featured work"/>
 
 <!-- PROJECTS:START -->
 
@@ -76,7 +99,7 @@
 
 <img src="assets/divider.svg" width="100%"/>
 
-<img src="assets/section-03.svg" width="100%" alt="03 Tech universe"/>
+<img src="assets/section-04.svg" width="100%" alt="04 Tech universe"/>
 
 <p align="center">
   <img src="assets/tech-orbit.svg" width="100%" alt="Tech stack orbiting in 3D: PyTorch, TensorFlow, OpenCV, React, TypeScript, FastAPI, Docker and more"/>
@@ -84,7 +107,7 @@
 
 <img src="assets/divider.svg" width="100%"/>
 
-<img src="assets/section-04.svg" width="100%" alt="04 GitHub analytics"/>
+<img src="assets/section-05.svg" width="100%" alt="05 GitHub analytics"/>
 
 <p align="center">
   <img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution skyline"/>
@@ -96,9 +119,23 @@
 </p>
 
 
+### 📡 Recently updated
+
+<!-- RECENT:START -->
+| Repository | What it is | Language | Last update |
+|:--|:--|:-:|:-:|
+| [sctrel-website](https://github.com/Hidayatullahsattarkhail/sctrel-website) | SCTREL: generate synthetic CT from MRI in your browser (research demo) | `HTML` | 2026-12-11 |
+| [chest-xray-pneumonia-classifier](https://github.com/Hidayatullahsattarkhail/chest-xray-pneumonia-classifier) | AI-powered chest X-ray pneumonia classifier using DenseNet121, deployed on Hugging Face… | `Python` | 2026-06-13 |
+| [os-algorithm-visualizer](https://github.com/Hidayatullahsattarkhail/os-algorithm-visualizer) | Visualize CPU scheduling, memory allocation and disk scheduling with live Gantt charts |  | 2026-05-10 |
+| [clinic-management-system](https://github.com/Hidayatullahsattarkhail/clinic-management-system) |  |  | 2026-01-14 |
+| [Sattarkhail](https://github.com/Hidayatullahsattarkhail/Sattarkhail) | Personal AI & ML portfolio website | `TypeScript` | 2025-12-21 |
+
+<sub>Updated automatically every day · last refresh 2026-12-13</sub>
+<!-- RECENT:END -->
+
 <img src="assets/divider.svg" width="100%"/>
 
-<img src="assets/section-05.svg" width="100%" alt="05 Arcade: Neural Defender"/>
+<img src="assets/section-06.svg" width="100%" alt="06 Arcade: Neural Defender"/>
 
 <!-- GAME:START -->
 
@@ -741,7 +778,7 @@ endsolid hidayat_monogram
 
 <img src="assets/divider.svg" width="100%"/>
 
-<img src="assets/section-06.svg" width="100%" alt="06 Connect"/>
+<img src="assets/section-07.svg" width="100%" alt="07 Connect"/>
 
 <p align="center">
   <img src="https://img.shields.io/badge/🔬_Research-Medical_AI_Collaboration-00f5ff?style=for-the-badge&labelColor=0a0f1e"/>
@@ -752,23 +789,25 @@ endsolid hidayat_monogram
 <p align="center">
   <a href="mailto:hidayatullahsattarkhail@gmail.com"><b>hidayatullahsattarkhail@gmail.com</b></a>
   &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/hidayat-ullah-b77b3a283"><b>LinkedIn</b></a>
+  <a href="https://www.linkedin.com/in/hidayatullah-sattarkhail-b77b3a283"><b>LinkedIn</b></a>
   &nbsp;·&nbsp;
   <a href="https://sattarkhail.netlify.app/"><b>Portfolio</b></a>
   &nbsp;·&nbsp;
   <a href="https://huggingface.co/hidayatullah099"><b>Hugging Face</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.researchgate.net/profile/Hidayat-Sattarkhail"><b>ResearchGate</b></a>
 </p>
 
 <details>
 <summary><b>🏅 Certifications</b></summary>
 <br/>
 
-| Certificate | Issuer | Domain |
-|:--|:--|:--|
-| Google Data Analytics Professional | Google / Coursera | Data & Analytics |
-| Data Visualization | Industry Provider | Visual Analytics |
-| AI Pricing & ROI Strategy | Industry Provider | AI Business Strategy |
-| Microsoft Word & Excel | Microsoft | Productivity |
+| Certificate | Issuer |
+|:--|:--|
+| Google Data Analytics Specialization | Google · Coursera |
+| Foundations: Data, Data, Everywhere | Google · Coursera |
+| Python: Introduction to Data Science and Machine Learning A-Z | Online course |
+| C, C++, PHP & Java: Complete Guide to Modern Programming | Online course |
 
 </details>
 

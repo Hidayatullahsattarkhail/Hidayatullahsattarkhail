@@ -48,14 +48,14 @@ def terminal():
         ("hdr", "hidayat@paf-iast"),
         ("sep", "────────────────────────────────────────"),
         ("kv", "Role", "AI Engineer · Medical Imaging Researcher"),
-        ("kv", "Degree", "BS Artificial Intelligence @ PAF-IAST"),
-        ("kv", "Location", "Islamabad, Pakistan"),
+        ("kv", "Degree", "BS Artificial Intelligence @ PAF-IAST (2024 →)"),
+        ("kv", "Experience", "AI Research Intern @ Sino-Pak Center for AI"),
         ("kv", "Research", "SCTREL: MRI → synthetic CT (SynthRAD2025)"),
         ("kv", "Shipping", "Social Manager · PneumoScan"),
         ("kv", "AI Stack", "PyTorch · TensorFlow · OpenCV · Hugging Face"),
         ("kv", "Web Stack", "React · TypeScript · Fastify · FastAPI · Prisma"),
-        ("kv", "Learning", "Image registration · MLOps · Deployment"),
-        ("kv", "Goal", "AI research that reaches real clinics"),
+        ("kv", "Leadership", "IEEE · Hult Prize · Volleyball Society"),
+        ("kv", "Goal", "AI entrepreneur: products that solve real problems"),
         ("blk",),
     ]
     x0, y0, lh = 470, 92, 26.5
@@ -267,3 +267,41 @@ if __name__ == "__main__":
             ("05", "CONNECT", "// research, internships and freelance", AMBER)]
     for num, t, s, c in secs:
         open(f"{o}/section-{num}.svg", "w").write(section(num, t, s, c))
+
+
+# ───────────────────────── experience timeline ─────────────────────────
+def experience(items):
+    COL = {"cyan": CYAN, "violet": VIOLET, "pink": PINK, "green": GREEN, "amber": AMBER}
+    groups = [("tech", "TECH & RESEARCH", CYAN, 24), ("leadership", "LEADERSHIP & CREATIVE", PINK, 664)]
+    ih = 96
+    n = max(sum(1 for i in items if i["group"] == g) for g, *_ in groups)
+    H = 110 + n * ih - 4
+    out = []
+    for gi, (g, label, gc, x0) in enumerate(groups):
+        rows = [i for i in items if i["group"] == g]
+        lx = x0 + 22
+        out.append(f'<text x="{x0}" y="46" font-family="{MONO}" font-size="15" font-weight="700" letter-spacing="3" fill="{gc}">{esc(label)}</text>'
+                   f'<line x1="{x0}" y1="60" x2="{x0+592}" y2="60" stroke="{gc}" stroke-opacity=".25"/>')
+        if rows:
+            y_end = 110 + (len(rows) - 1) * ih
+            out.append(f'<line x1="{lx}" y1="110" x2="{lx}" y2="{y_end}" stroke="{gc}" stroke-opacity=".35" stroke-width="2"/>'
+                       f'<line x1="{lx}" y1="110" x2="{lx}" y2="{y_end}" stroke="{gc}" stroke-width="2.5" stroke-dasharray="40 {y_end}" filter="url(#g)">'
+                       f'<animate attributeName="stroke-dashoffset" values="40;-{y_end}" dur="{3 + gi}s" repeatCount="indefinite"/></line>')
+        for k, it in enumerate(rows):
+            y = 110 + k * ih
+            c = COL.get(it.get("accent", "cyan"), CYAN)
+            out.append(
+                f'<circle cx="{lx}" cy="{y}" r="11" fill="{c}" fill-opacity=".15"><animate attributeName="r" values="8;14;8" begin="{k*0.35:.2f}s" dur="2.4s" repeatCount="indefinite"/></circle>'
+                f'<circle cx="{lx}" cy="{y}" r="6" fill="{c}" filter="url(#g)"/>'
+                f'<rect x="{lx+24}" y="{y-41}" width="{592-46}" height="{ih-14}" rx="12" fill="#0f1733" stroke="{c}" stroke-opacity=".35"/>'
+                f'<text x="{lx+42}" y="{y-15}" font-family="{SANS}" font-size="18" font-weight="700" fill="{TEXT}">{esc(it["role"])}</text>'
+                f'<text x="{x0+592-14}" y="{y-15}" text-anchor="end" font-family="{MONO}" font-size="12" fill="{c}">{esc(it["dates"])}</text>'
+                f'<text x="{lx+42}" y="{y+6}" font-family="{MONO}" font-size="13" fill="{c}">{esc(it["org"])}</text>'
+                f'<text x="{lx+42}" y="{y+27}" font-family="{SANS}" font-size="14" fill="{MUTED}">{esc(it["line"])}</text>')
+    return f'''{svg_open(W, H)}
+<defs><filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="fr"><rect width="{W}" height="{H}" rx="18"/></clipPath></defs>
+<g clip-path="url(#fr)"><rect width="{W}" height="{H}" fill="#0a0f1e"/>
+{"".join(out)}</g>
+<rect x="1" y="1" width="{W-2}" height="{H-2}" rx="17" stroke="{VIOLET}" stroke-opacity=".4"/>
+</svg>'''

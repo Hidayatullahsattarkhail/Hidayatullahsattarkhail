@@ -8,7 +8,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 
-import hero, cards, extras, board, playground  # noqa: E402
+import hero, cards, extras, board, playground, activity  # noqa: E402
 
 A = os.path.join(ROOT, "assets")
 os.makedirs(A, exist_ok=True)
@@ -22,11 +22,12 @@ open(f"{A}/tech-orbit.svg", "w", encoding="utf-8").write(extras.tech_orbit())
 open(f"{A}/divider.svg", "w", encoding="utf-8").write(extras.ecg())
 open(f"{A}/footer.svg", "w", encoding="utf-8").write(extras.footer())
 for num, t, s, c in [("01", "WHOAMI", "// the human behind the commits", extras.CYAN),
-                     ("02", "FEATURED WORK", "// research, products and experiments", extras.PINK),
-                     ("03", "TECH UNIVERSE", "// tools orbiting my daily work", extras.VIOLET),
-                     ("04", "GITHUB ANALYTICS", "// live numbers, auto-updated", extras.GREEN),
-                     ("05", "ARCADE", "// my game, playable by anyone, right in the browser", extras.PINK),
-                     ("06", "CONNECT", "// research, internships and freelance", extras.AMBER)]:
+                     ("02", "EXPERIENCE", "// research, engineering and leadership", extras.GREEN),
+                     ("03", "FEATURED WORK", "// research, products and experiments", extras.PINK),
+                     ("04", "TECH UNIVERSE", "// tools orbiting my daily work", extras.VIOLET),
+                     ("05", "GITHUB ANALYTICS", "// live numbers, auto-updated", extras.CYAN),
+                     ("06", "ARCADE", "// my game, playable by anyone, right in the browser", extras.PINK),
+                     ("07", "CONNECT", "// research, internships and freelance", extras.AMBER)]:
     open(f"{A}/section-{num}.svg", "w", encoding="utf-8").write(extras.section(num, t, s, c))
 
 # data-driven art: remove stale cards, then redraw
@@ -35,6 +36,8 @@ for fn in os.listdir(A):
         os.remove(os.path.join(A, fn))
 cards.build_cards(P, A)
 open(f"{A}/project-board.svg", "w", encoding="utf-8").write(board.board(P))
+EXP = json.load(open(os.path.join(ROOT, "experience.json"), encoding="utf-8"))["experience"]
+open(f"{A}/experience.svg", "w", encoding="utf-8").write(extras.experience(EXP))
 
 
 # README projects section
@@ -80,4 +83,5 @@ new = re.sub(r"(<!-- PROJECTS:START -->).*?(<!-- PROJECTS:END -->)",
              lambda m: m.group(1) + "\n\n" + block + "\n\n" + m.group(2), readme, flags=re.S)
 open(rp, "w", encoding="utf-8").write(new)
 playground.render()
+activity.render()
 print(f"built {len(os.listdir(A))} assets, {len(feat)} cards, {len(P)} projects")

@@ -3,7 +3,7 @@ name: Build profile assets
 on:
   push:
     branches: [main]
-    paths: ["projects.json", "scripts/**"]
+    paths: ["projects.json", "experience.json", "scripts/**"]
   schedule:
     - cron: "7 19 * * *"   # daily, 00:07 Pakistan time: new Bug Sweeper board
   workflow_dispatch:
@@ -20,6 +20,8 @@ jobs:
         with:
           python-version: "3.12"
       - name: Redraw cards, project board and README section
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/build.py
       - name: Commit changes
         run: |

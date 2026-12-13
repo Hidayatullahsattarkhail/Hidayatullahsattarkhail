@@ -1,0 +1,23 @@
+{
+  "_help": "Edit this file to update your experience timeline. group: tech | leadership. Newest first. Push the change and the 'Build profile assets' action redraws assets/experience.svg.",
+  "experience": [
+    {"group": "tech", "role": "AI Research Intern", "org": "Sino-Pak Center for AI (SPCAI), PAF-IAST", "dates": "Aug 2026 – Oct 2026",
+     "line": "Trained small language models on healthcare data for IoT. Rated Excellent.", "accent": "cyan"},
+    {"group": "tech", "role": "AI Internship", "org": "Youth Tech Link National Tech", "dates": "Jul 2025 – Sep 2025",
+     "line": "Artificial intelligence internship programme.", "accent": "violet"},
+    {"group": "tech", "role": "Website Developer", "org": "DesignClinicpk", "dates": "Feb 2025 – Sep 2025",
+     "line": "Built client websites, including a web development internship.", "accent": "green"},
+    {"group": "tech", "role": "Graphic Design Intern", "org": "ASET, PAF-IAST", "dates": "Apr 2025",
+     "line": "Flyers, social media content and website designs for ASET.", "accent": "pink"},
+    {"group": "leadership", "role": "Director Marketing Communications", "org": "Hult Prize PAF-IAST", "dates": "Nov 2025 – Dec 2026",
+     "line": "Led marketing and communications for the Hult Prize campus programme.", "accent": "amber"},
+    {"group": "leadership", "role": "Director of Social Media", "org": "IEEE Student Branch PAF-IAST", "dates": "Oct 2024 – Dec 2026",
+     "line": "Ran campaigns, edited promo videos and grew event outreach.", "accent": "cyan"},
+    {"group": "leadership", "role": "Director of Volleyball", "org": "Volleyball Society, PAF-IAST", "dates": "Sep 2025 – Present",
+     "line": "Leading the society: events, student teams and tournaments.", "accent": "green"},
+    {"group": "leadership", "role": "Media Team", "org": "Pak-Austria Model United Nations", "dates": "Jan 2026 – Present",
+     "line": "Photography and videography for PAMUN sessions and promotion.", "accent": "pink"},
+    {"group": "leadership", "role": "Graphic Designer", "org": "Sports Society, PAF-IAST", "dates": "Nov 2025 – Dec 2025",
+     "line": "Posters, banners and match graphics for university tournaments.", "accent": "violet"}
+  ]
+}
