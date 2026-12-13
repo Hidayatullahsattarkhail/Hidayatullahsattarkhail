@@ -50,13 +50,30 @@
   <img src="assets/experience.svg" width="100%" alt="Experience: AI Research Intern at Sino-Pak Center for AI, Website Developer at DesignClinicpk, Graphic Design Intern at ASET; leadership at Hult Prize, IEEE Student Branch, Volleyball Society and PAMUN"/>
 </p>
 
+<img src="assets/sub-certs.svg" width="100%" alt="Certifications"/>
+
+<p align="center">
+  <img src="assets/certifications.svg" width="100%" alt="Certifications: Google Data Analytics Specialization; Foundations: Data, Data, Everywhere (Google); Python: Introduction to Data Science and Machine Learning A-Z; C, C++, PHP and Java: Complete Guide to Modern Programming"/>
+</p>
+
+<img src="assets/sub-coursework.svg" width="100%" alt="Coursework"/>
+
+<p align="center">
+  <a href="https://github.com/Hidayatullahsattarkhail/Programming-Fundamentals"><img src="assets/course-programming-fundamentals.svg" height="46" alt="Programming Fundamentals"/></a>
+  <a href="https://github.com/Hidayatullahsattarkhail/Data-Structures-and-Algorithms"><img src="assets/course-data-structures-and-algorithms.svg" height="46" alt="Data Structures & Algorithms"/></a>
+  <a href="https://github.com/Hidayatullahsattarkhail/Programming-for-Artificial-Intelligence"><img src="assets/course-programming-for-artificial-intelligence.svg" height="46" alt="Programming for AI"/></a>
+  <a href="https://github.com/Hidayatullahsattarkhail/Fundamentals-of-ICT"><img src="assets/course-fundamentals-of-ict.svg" height="46" alt="Fundamentals of ICT"/></a>
+  <a href="https://github.com/Hidayatullahsattarkhail/AI-Extra-Projects"><img src="assets/course-ai-extra-projects.svg" height="46" alt="AI Extra Projects"/></a>
+  <a href="https://github.com/Hidayatullahsattarkhail/Community-Service"><img src="assets/course-community-service.svg" height="46" alt="Community Service"/></a>
+</p>
+
 <img src="assets/divider.svg" width="100%"/>
 
 <img src="assets/section-03.svg" width="100%" alt="03 Featured work"/>
 
 <!-- PROJECTS:START -->
 
-### 🟢 Shipped & live
+<img src="assets/sub-shipped.svg" width="100%" alt="Shipped and live"/>
 
 <p align="center">
   <a href="https://huggingface.co/spaces/hidayatullah099/sctrel-mri-to-ct"><img src="assets/card-sctrel.svg" width="49%" alt="SCTREL: MRI → Synthetic CT"/></a>
@@ -66,7 +83,7 @@
   <a href="https://github.com/Hidayatullahsattarkhail/AI-Smart-Gesture-Mirror"><img src="assets/card-gesture-mirror.svg" width="49%" alt="AI Smart Gesture Mirror"/></a>
 </p>
 
-### 🛠️ Currently building
+<img src="assets/sub-building.svg" width="100%" alt="Currently building"/>
 
 <p align="center">
   <a href="https://github.com/Hidayatullahsattarkhail"><img src="assets/card-social-manager.svg" width="49%" alt="Social Manager"/></a>
@@ -76,7 +93,7 @@
   <a href="https://github.com/Hidayatullahsattarkhail"><img src="assets/card-notify.svg" width="49%" alt="Notify: AI Learning Platform"/></a>
 </p>
 
-### 🗂️ Project board
+<img src="assets/sub-board.svg" width="100%" alt="Project board"/>
 
 <p align="center"><img src="assets/project-board.svg" width="100%" alt="Project board: shipped, in progress, coming next"/></p>
 
@@ -118,7 +135,7 @@
 </p>
 
 
-### 📡 Recently updated
+<img src="assets/sub-recent.svg" width="100%" alt="Recently updated"/>
 
 <!-- RECENT:START -->
 <p align="center">
@@ -154,7 +171,7 @@ _No scores yet. Be the first name on the board._
 
 <!-- PLAYGROUND:START -->
 
-### 🐛 Bug Sweeper: play it right here
+<img src="assets/sub-sweeper.svg" width="100%" alt="Bug Sweeper: play it right here"/>
 
 <p align="center"><sub>Click a 🟪 tile to reveal it. A number tells you how many bugs touch that tile, ✅ means none do.<br/>
 Reveal every safe tile without opening a 💥🐛. New board every day (2026-12-13). Refresh the page to start over.</sub></p>
@@ -790,32 +807,6 @@ endsolid hidayat_monogram
   &nbsp;·&nbsp;
   <a href="https://www.researchgate.net/profile/Hidayat-Sattarkhail"><b>ResearchGate</b></a>
 </p>
-
-<details>
-<summary><b>🏅 Certifications</b></summary>
-<br/>
-
-| Certificate | Issuer |
-|:--|:--|
-| Google Data Analytics Specialization | Google · Coursera |
-| Foundations: Data, Data, Everywhere | Google · Coursera |
-| Python: Introduction to Data Science and Machine Learning A-Z | Online course |
-| C, C++, PHP & Java: Complete Guide to Modern Programming | Online course |
-
-</details>
-
-<details>
-<summary><b>📚 Coursework repos</b></summary>
-<br/>
-
-[Programming Fundamentals](https://github.com/Hidayatullahsattarkhail/Programming-Fundamentals) ·
-[Data Structures & Algorithms](https://github.com/Hidayatullahsattarkhail/Data-Structures-and-Algorithms) ·
-[Programming for AI](https://github.com/Hidayatullahsattarkhail/Programming-for-Artificial-Intelligence) ·
-[Fundamentals of ICT](https://github.com/Hidayatullahsattarkhail/Fundamentals-of-ICT) ·
-[AI Extra Projects](https://github.com/Hidayatullahsattarkhail/AI-Extra-Projects) ·
-[Community Service](https://github.com/Hidayatullahsattarkhail/Community-Service)
-
-</details>
 
 <p align="center"><sub>© 2026 Hidayat Ullah. All rights reserved. This profile's design, artwork, code and game are original work and may not be copied, re-hosted or reused without written permission. See <a href="LICENSE">LICENSE</a>.</sub></p>
 

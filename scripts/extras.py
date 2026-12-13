@@ -305,3 +305,74 @@ def experience(items):
 {"".join(out)}</g>
 <rect x="1" y="1" width="{W-2}" height="{H-2}" rx="17" stroke="{VIOLET}" stroke-opacity=".4"/>
 </svg>'''
+
+
+# ───────────────────────── sub-headings, certificates, coursework chips ─────────────────────────
+SUBHEADS = {
+    "shipped": ("SHIPPED & LIVE", GREEN), "building": ("CURRENTLY BUILDING", AMBER), "next": ("COMING NEXT", VIOLET),
+    "board": ("PROJECT BOARD", CYAN), "recent": ("RECENTLY UPDATED", GREEN), "certs": ("CERTIFICATIONS", AMBER),
+    "coursework": ("COURSEWORK", CYAN), "sweeper": ("BUG SWEEPER · PLAY IT RIGHT HERE", PINK),
+}
+
+
+def subhead(key):
+    title, c = SUBHEADS[key]
+    H = 56
+    tw = len(title) * 15 + 40
+    return f'''{svg_open(W, H)}
+<defs><linearGradient id="ln" gradientUnits="userSpaceOnUse" x1="{f(tw)}" y1="0" x2="{W}" y2="0"><stop offset="0" stop-color="{c}" stop-opacity=".7"/><stop offset="1" stop-color="{c}" stop-opacity="0"/></linearGradient>
+<filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect x="4" y="16" width="5" height="26" rx="2.5" fill="{c}" filter="url(#g)"><animate attributeName="opacity" values=".5;1;.5" dur="2s" repeatCount="indefinite"/></rect>
+<text x="22" y="37" font-family="{MONO}" font-size="19" font-weight="700" letter-spacing="3.5" fill="{c}">{esc(title)}</text>
+<line x1="{f(tw)}" y1="30" x2="{W-4}" y2="30" stroke="url(#ln)" stroke-width="1.5"/>
+<circle cx="{f(tw)}" cy="30" r="3.5" fill="{c}"><animate attributeName="cx" values="{f(tw)};{W-60};{f(tw)}" dur="7s" repeatCount="indefinite"/></circle>
+</svg>'''
+
+
+def certs(items):
+    COL = {"cyan": CYAN, "violet": VIOLET, "pink": PINK, "green": GREEN, "amber": AMBER}
+    cw, ch, gap = 604, 104, 24
+    rows = (len(items) + 1) // 2
+    H = 24 + rows * (ch + gap)
+    out = []
+    for i, it in enumerate(items):
+        x = 24 + (i % 2) * (cw + gap)
+        y = 24 + (i // 2) * (ch + gap)
+        c = COL.get(it.get("accent", "cyan"), CYAN)
+        name = it["name"]
+        # wrap the name onto two lines if long
+        words, l1, l2 = name.split(), "", ""
+        for w_ in words:
+            if len(l1) + len(w_) + 1 <= 44 and not l2:
+                l1 = (l1 + " " + w_).strip()
+            else:
+                l2 = (l2 + " " + w_).strip()
+        ty = y + (40 if l2 else 50)
+        out.append(
+            f'<rect x="{x}" y="{y}" width="{cw}" height="{ch}" rx="16" fill="#0f1733" stroke="{c}" stroke-opacity=".35"/>'
+            # ribbon medal
+            f'<g transform="translate({x+52} {y+52})" filter="url(#g)"><path d="M-10,8 L-16,34 L-6,28 L0,38 L4,12 Z M10,8 L16,34 L6,28 L0,38 L-4,12 Z" fill="{c}" fill-opacity=".55"/>'
+            f'<circle r="20" fill="#0a0f1e" stroke="{c}" stroke-width="3"/><path d="M-8,0 L-2,6 L9,-6" stroke="{c}" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
+            f'<circle r="26" fill="none" stroke="{c}" stroke-opacity=".5"><animate attributeName="r" values="22;30;22" begin="{i*0.5:.1f}s" dur="3s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".6;0;.6" begin="{i*0.5:.1f}s" dur="3s" repeatCount="indefinite"/></circle></g>'
+            f'<text x="{x+100}" y="{ty}" font-family="{SANS}" font-size="18" font-weight="700" fill="{TEXT}">{esc(l1)}</text>'
+            + (f'<text x="{x+100}" y="{ty+23}" font-family="{SANS}" font-size="18" font-weight="700" fill="{TEXT}">{esc(l2)}</text>' if l2 else "")
+            + f'<text x="{x+100}" y="{ty + (47 if l2 else 25)}" font-family="{MONO}" font-size="13" fill="{c}">{esc(it["issuer"])}</text>')
+    return f'''{svg_open(W, H)}
+<defs><filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="fr"><rect width="{W}" height="{H}" rx="18"/></clipPath></defs>
+<g clip-path="url(#fr)"><rect width="{W}" height="{H}" fill="#0a0f1e"/>{"".join(out)}</g>
+<rect x="1" y="1" width="{W-2}" height="{H-2}" rx="17" stroke="{AMBER}" stroke-opacity=".35"/>
+</svg>'''
+
+
+def chip(label, c):
+    w = int(len(label) * 9.2 + 64)
+    H = 52
+    return f'''{svg_open(w, H)}
+<defs><filter id="g" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<style>.p {{ animation: p 2.6s ease-in-out infinite }} @keyframes p {{ 0%,100% {{ stroke-opacity:.35 }} 50% {{ stroke-opacity:.95 }} }}</style></defs>
+<rect x="3" y="3" width="{w-6}" height="{H-6}" rx="23" fill="#0f1733"/>
+<rect class="p" x="3" y="3" width="{w-6}" height="{H-6}" rx="23" stroke="{c}" stroke-width="2" filter="url(#g)"/>
+<path d="M24,18 h10 l3,4 h9 v12 h-22 z" fill="none" stroke="{c}" stroke-width="2" stroke-linejoin="round"/>
+<text x="56" y="32" font-family="{SANS}" font-size="15.5" font-weight="600" fill="{TEXT}">{esc(label)}</text>
+</svg>'''

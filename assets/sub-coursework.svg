@@ -1,0 +1,9 @@
+<!-- © 2026 Hidayat Ullah (github.com/Hidayatullahsattarkhail). All rights reserved. Not for reuse. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="56" viewBox="0 0 1280 56" fill="none" ><metadata>© 2026 Hidayat Ullah (github.com/Hidayatullahsattarkhail). All rights reserved. Not for reuse.</metadata>
+<defs><linearGradient id="ln" gradientUnits="userSpaceOnUse" x1="190" y1="0" x2="1280" y2="0"><stop offset="0" stop-color="#00f5ff" stop-opacity=".7"/><stop offset="1" stop-color="#00f5ff" stop-opacity="0"/></linearGradient>
+<filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect x="4" y="16" width="5" height="26" rx="2.5" fill="#00f5ff" filter="url(#g)"><animate attributeName="opacity" values=".5;1;.5" dur="2s" repeatCount="indefinite"/></rect>
+<text x="22" y="37" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="19" font-weight="700" letter-spacing="3.5" fill="#00f5ff">COURSEWORK</text>
+<line x1="190" y1="30" x2="1276" y2="30" stroke="url(#ln)" stroke-width="1.5"/>
+<circle cx="190" cy="30" r="3.5" fill="#00f5ff"><animate attributeName="cx" values="190;1220;190" dur="7s" repeatCount="indefinite"/></circle>
+</svg>

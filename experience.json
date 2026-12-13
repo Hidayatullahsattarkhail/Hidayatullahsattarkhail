@@ -1,5 +1,5 @@
 {
-  "_help": "Edit this file to update your experience timeline. group: tech | leadership. Newest first. Push the change and the 'Build profile assets' action redraws assets/experience.svg.",
+  "_help": "Edit this file to update your experience timeline, certifications and coursework chips. group: tech | leadership. Newest first. Push the change and the 'Build profile assets' action redraws the images.",
   "experience": [
     {
       "group": "tech",
@@ -56,6 +56,54 @@
       "dates": "Jan 2026 – Present",
       "line": "Photography and videography for PAMUN sessions and promotion.",
       "accent": "pink"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Google Data Analytics Specialization",
+      "issuer": "Google · Coursera",
+      "accent": "cyan"
+    },
+    {
+      "name": "Foundations: Data, Data, Everywhere",
+      "issuer": "Google · Coursera",
+      "accent": "green"
+    },
+    {
+      "name": "Python: Introduction to Data Science and Machine Learning A-Z",
+      "issuer": "Online course",
+      "accent": "pink"
+    },
+    {
+      "name": "C, C++, PHP & Java: Complete Guide to Modern Programming",
+      "issuer": "Online course",
+      "accent": "amber"
+    }
+  ],
+  "coursework": [
+    {
+      "name": "Programming Fundamentals",
+      "repo": "Programming-Fundamentals"
+    },
+    {
+      "name": "Data Structures & Algorithms",
+      "repo": "Data-Structures-and-Algorithms"
+    },
+    {
+      "name": "Programming for AI",
+      "repo": "Programming-for-Artificial-Intelligence"
+    },
+    {
+      "name": "Fundamentals of ICT",
+      "repo": "Fundamentals-of-ICT"
+    },
+    {
+      "name": "AI Extra Projects",
+      "repo": "AI-Extra-Projects"
+    },
+    {
+      "name": "Community Service",
+      "repo": "Community-Service"
     }
   ]
 }

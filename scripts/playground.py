@@ -69,7 +69,7 @@ def monogram_stl():
 
 def block(today):
     seed = today.isoformat()
-    return f'''### 🐛 Bug Sweeper: play it right here
+    return f'''<img src="assets/sub-sweeper.svg" width="100%" alt="Bug Sweeper: play it right here"/>
 
 <p align="center"><sub>Click a 🟪 tile to reveal it. A number tells you how many bugs touch that tile, ✅ means none do.<br/>
 Reveal every safe tile without opening a 💥🐛. New board every day ({seed}). Refresh the page to start over.</sub></p>

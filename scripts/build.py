@@ -38,6 +38,16 @@ cards.build_cards(P, A)
 open(f"{A}/project-board.svg", "w", encoding="utf-8").write(board.board(P))
 EXP = json.load(open(os.path.join(ROOT, "experience.json"), encoding="utf-8"))["experience"]
 open(f"{A}/experience.svg", "w", encoding="utf-8").write(extras.experience(EXP))
+EXPD = json.load(open(os.path.join(ROOT, "experience.json"), encoding="utf-8"))
+open(f"{A}/certifications.svg", "w", encoding="utf-8").write(extras.certs(EXPD.get("certifications", [])))
+for k in extras.SUBHEADS:
+    open(f"{A}/sub-{k}.svg", "w", encoding="utf-8").write(extras.subhead(k))
+for fn in os.listdir(A):
+    if fn.startswith("course-"):
+        os.remove(os.path.join(A, fn))
+CC = [extras.CYAN, extras.PINK, extras.GREEN, extras.AMBER, extras.VIOLET]
+for i, c_ in enumerate(EXPD.get("coursework", [])):
+    open(f"{A}/course-{c_['repo'].lower()}.svg", "w", encoding="utf-8").write(extras.chip(c_["name"], CC[i % len(CC)]))
 
 
 # README projects section
@@ -62,12 +72,12 @@ others = [p for p in P if not p.get("featured")]
 
 parts = []
 if shipped:
-    parts.append("### 🟢 Shipped & live\n\n" + card_rows(shipped))
+    parts.append('<img src="assets/sub-shipped.svg" width="100%" alt="Shipped and live"/>\n\n' + card_rows(shipped))
 if building:
-    parts.append("### 🛠️ Currently building\n\n" + card_rows(building))
+    parts.append('<img src="assets/sub-building.svg" width="100%" alt="Currently building"/>\n\n' + card_rows(building))
 if nextup:
-    parts.append("### 🧭 Coming next\n\n" + card_rows(nextup))
-parts.append('### 🗂️ Project board\n\n<p align="center"><img src="assets/project-board.svg" width="100%" alt="Project board: shipped, in progress, coming next"/></p>')
+    parts.append('<img src="assets/sub-next.svg" width="100%" alt="Coming next"/>\n\n' + card_rows(nextup))
+parts.append('<img src="assets/sub-board.svg" width="100%" alt="Project board"/>\n\n<p align="center"><img src="assets/project-board.svg" width="100%" alt="Project board: shipped, in progress, coming next"/></p>')
 if others:
     icon = {"shipped": "🟢", "in-progress": "🛠️", "next": "🧭"}
     rows = "\n".join(

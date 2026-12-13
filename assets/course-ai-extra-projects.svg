@@ -1,0 +1,9 @@
+<!-- © 2026 Hidayat Ullah (github.com/Hidayatullahsattarkhail). All rights reserved. Not for reuse. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="52" viewBox="0 0 220 52" fill="none" ><metadata>© 2026 Hidayat Ullah (github.com/Hidayatullahsattarkhail). All rights reserved. Not for reuse.</metadata>
+<defs><filter id="g" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<style>.p { animation: p 2.6s ease-in-out infinite } @keyframes p { 0%,100% { stroke-opacity:.35 } 50% { stroke-opacity:.95 } }</style></defs>
+<rect x="3" y="3" width="214" height="46" rx="23" fill="#0f1733"/>
+<rect class="p" x="3" y="3" width="214" height="46" rx="23" stroke="#7b2fff" stroke-width="2" filter="url(#g)"/>
+<path d="M24,18 h10 l3,4 h9 v12 h-22 z" fill="none" stroke="#7b2fff" stroke-width="2" stroke-linejoin="round"/>
+<text x="56" y="32" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#e6edf3">AI Extra Projects</text>
+</svg>
