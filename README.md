@@ -95,9 +95,6 @@
   <img src="https://streak-stats.demolab.com/?user=hidayatullahsattarkhail&theme=tokyonight&background=0a0f1e&border=1f2a44&stroke=7b2fff&ring=00f5ff&fire=ff2bd6&currStreakLabel=00f5ff" height="170"/>
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Hidayatullahsattarkhail/Hidayatullahsattarkhail/output/snake-dark.svg" width="100%" alt="Snake eating the contribution graph"/>
-</p>
 
 <img src="assets/divider.svg" width="100%"/>
 
