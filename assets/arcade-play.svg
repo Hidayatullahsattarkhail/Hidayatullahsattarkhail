@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="110" viewBox="0 0 520 110" fill="none" >
+<!-- © 2026 Hidayat Ullah (github.com/Hidayatullahsattarkhail). All rights reserved. Not for reuse. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="110" viewBox="0 0 520 110" fill="none" ><metadata>© 2026 Hidayat Ullah (github.com/Hidayatullahsattarkhail). All rights reserved. Not for reuse.</metadata>
 <defs><linearGradient id="bg" x1="0" x2="1"><stop offset="0" stop-color="#00f5ff"/><stop offset="1" stop-color="#7b2fff"/></linearGradient>
 <filter id="g" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 <style>.p { animation: p 1.8s ease-in-out infinite; transform-origin: 260px 55px } @keyframes p { 0%,100% { transform: scale(.97) } 50% { transform: scale(1) } }</style></defs>

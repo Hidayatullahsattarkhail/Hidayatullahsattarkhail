@@ -785,6 +785,8 @@ endsolid hidayat_monogram
 
 </details>
 
+<p align="center"><sub>© 2026 Hidayat Ullah. All rights reserved. This profile's design, artwork, code and game are original work and may not be copied, re-hosted or reused without written permission. See <a href="LICENSE">LICENSE</a>.</sub></p>
+
 <p align="center">
   <img src="assets/footer.svg" width="100%" alt="Thanks for visiting"/>
 </p>

@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="70" viewBox="0 0 1280 70" fill="none" >
+<!-- © 2026 Hidayat Ullah (github.com/Hidayatullahsattarkhail). All rights reserved. Not for reuse. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="70" viewBox="0 0 1280 70" fill="none" ><metadata>© 2026 Hidayat Ullah (github.com/Hidayatullahsattarkhail). All rights reserved. Not for reuse.</metadata>
 <defs><linearGradient id="eg" x1="0" x2="1"><stop offset="0" stop-color="#00f5ff" stop-opacity="0"/><stop offset=".15" stop-color="#00f5ff"/><stop offset=".85" stop-color="#ff2bd6"/><stop offset="1" stop-color="#ff2bd6" stop-opacity="0"/></linearGradient>
 <filter id="g" x="-5%" y="-100%" width="110%" height="300%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 <style>.beat { stroke-dasharray: 260 2600; animation: beat 3.2s linear infinite } @keyframes beat { from { stroke-dashoffset: 260 } to { stroke-dashoffset: -2600 } }</style></defs>

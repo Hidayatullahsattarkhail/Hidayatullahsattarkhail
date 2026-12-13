@@ -55,9 +55,13 @@ def vals(seq):
     return ";".join(f(v) for v in seq)
 
 
+COPYRIGHT = "© 2026 Hidayat Ullah (github.com/Hidayatullahsattarkhail). All rights reserved. Not for reuse."
+
+
 def svg_open(w, h, extra=""):
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" '
-            f'viewBox="0 0 {w} {h}" fill="none" {extra}>')
+    return (f'<!-- {COPYRIGHT} -->\n<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" '
+            f'viewBox="0 0 {w} {h}" fill="none" {extra}>'
+            f'<metadata>{COPYRIGHT}</metadata>')
 
 
 def stars(rng, w, h, n, ymax=None, cls="tw"):
