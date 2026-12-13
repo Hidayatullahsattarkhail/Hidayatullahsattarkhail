@@ -122,6 +122,707 @@ _No scores yet. Be the first name on the board._
 
 <!-- GAME:END -->
 
+<!-- PLAYGROUND:START -->
+
+### 🐛 Bug Sweeper: play it right here
+
+<p align="center"><sub>Click a 🟪 tile to reveal it. A number tells you how many bugs touch that tile, ✅ means none do.<br/>
+Reveal every safe tile without opening a 💥🐛. New board every day (2026-12-13). Refresh the page to start over.</sub></p>
+
+<table align="center">
+<tr><td align="center"><details><summary>🟪</summary>✅</details></td><td align="center"><details><summary>🟪</summary>1️⃣</details></td><td align="center"><details><summary>🟪</summary>1️⃣</details></td><td align="center"><details><summary>🟪</summary>1️⃣</details></td><td align="center"><details><summary>🟪</summary>✅</details></td><td align="center"><details><summary>🟪</summary>✅</details></td></tr>
+<tr><td align="center"><details><summary>🟪</summary>✅</details></td><td align="center"><details><summary>🟪</summary>2️⃣</details></td><td align="center"><details><summary>🟪</summary>💥🐛</details></td><td align="center"><details><summary>🟪</summary>3️⃣</details></td><td align="center"><details><summary>🟪</summary>1️⃣</details></td><td align="center"><details><summary>🟪</summary>✅</details></td></tr>
+<tr><td align="center"><details><summary>🟪</summary>1️⃣</details></td><td align="center"><details><summary>🟪</summary>3️⃣</details></td><td align="center"><details><summary>🟪</summary>💥🐛</details></td><td align="center"><details><summary>🟪</summary>💥🐛</details></td><td align="center"><details><summary>🟪</summary>1️⃣</details></td><td align="center"><details><summary>🟪</summary>✅</details></td></tr>
+<tr><td align="center"><details><summary>🟪</summary>💥🐛</details></td><td align="center"><details><summary>🟪</summary>2️⃣</details></td><td align="center"><details><summary>🟪</summary>2️⃣</details></td><td align="center"><details><summary>🟪</summary>2️⃣</details></td><td align="center"><details><summary>🟪</summary>1️⃣</details></td><td align="center"><details><summary>🟪</summary>✅</details></td></tr>
+<tr><td align="center"><details><summary>🟪</summary>1️⃣</details></td><td align="center"><details><summary>🟪</summary>2️⃣</details></td><td align="center"><details><summary>🟪</summary>2️⃣</details></td><td align="center"><details><summary>🟪</summary>2️⃣</details></td><td align="center"><details><summary>🟪</summary>1️⃣</details></td><td align="center"><details><summary>🟪</summary>✅</details></td></tr>
+<tr><td align="center"><details><summary>🟪</summary>✅</details></td><td align="center"><details><summary>🟪</summary>1️⃣</details></td><td align="center"><details><summary>🟪</summary>💥🐛</details></td><td align="center"><details><summary>🟪</summary>💥🐛</details></td><td align="center"><details><summary>🟪</summary>1️⃣</details></td><td align="center"><details><summary>🟪</summary>✅</details></td></tr>
+</table>
+
+<details>
+<summary><b>🧊 Spin my 3D logo</b> (click to open, then drag to rotate and scroll to zoom)</summary>
+<br/>
+
+```stl
+solid hidayat_monogram
+facet normal 0 0 -1
+ outer loop
+  vertex -2 -3 -2
+  vertex -2 7 -2
+  vertex 26 7 -2
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex -2 -3 -2
+  vertex 26 7 -2
+  vertex 26 -3 -2
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex -2 -3 0
+  vertex 26 -3 0
+  vertex 26 7 0
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex -2 -3 0
+  vertex 26 7 0
+  vertex -2 7 0
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex -2 -3 -2
+  vertex 26 -3 -2
+  vertex 26 -3 0
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex -2 -3 -2
+  vertex 26 -3 0
+  vertex -2 -3 0
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex -2 7 -2
+  vertex -2 7 0
+  vertex 26 7 0
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex -2 7 -2
+  vertex 26 7 0
+  vertex 26 7 -2
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex -2 -3 -2
+  vertex -2 -3 0
+  vertex -2 7 0
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex -2 -3 -2
+  vertex -2 7 0
+  vertex -2 7 -2
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 26 -3 -2
+  vertex 26 7 -2
+  vertex 26 7 0
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 26 -3 -2
+  vertex 26 7 0
+  vertex 26 -3 0
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 0 0 0
+  vertex 0 4 0
+  vertex 3 4 0
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 0 0 0
+  vertex 3 4 0
+  vertex 3 0 0
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 0 0 14
+  vertex 3 0 14
+  vertex 3 4 14
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 0 0 14
+  vertex 3 4 14
+  vertex 0 4 14
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 0 0 0
+  vertex 3 0 0
+  vertex 3 0 14
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 0 0 0
+  vertex 3 0 14
+  vertex 0 0 14
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 0 4 0
+  vertex 0 4 14
+  vertex 3 4 14
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 0 4 0
+  vertex 3 4 14
+  vertex 3 4 0
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 0 0 0
+  vertex 0 0 14
+  vertex 0 4 14
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 0 0 0
+  vertex 0 4 14
+  vertex 0 4 0
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 3 0 0
+  vertex 3 4 0
+  vertex 3 4 14
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 3 0 0
+  vertex 3 4 14
+  vertex 3 0 14
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 8 0 0
+  vertex 8 4 0
+  vertex 11 4 0
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 8 0 0
+  vertex 11 4 0
+  vertex 11 0 0
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 8 0 14
+  vertex 11 0 14
+  vertex 11 4 14
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 8 0 14
+  vertex 11 4 14
+  vertex 8 4 14
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 8 0 0
+  vertex 11 0 0
+  vertex 11 0 14
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 8 0 0
+  vertex 11 0 14
+  vertex 8 0 14
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 8 4 0
+  vertex 8 4 14
+  vertex 11 4 14
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 8 4 0
+  vertex 11 4 14
+  vertex 11 4 0
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 8 0 0
+  vertex 8 0 14
+  vertex 8 4 14
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 8 0 0
+  vertex 8 4 14
+  vertex 8 4 0
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 11 0 0
+  vertex 11 4 0
+  vertex 11 4 14
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 11 0 0
+  vertex 11 4 14
+  vertex 11 0 14
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 3 0 5.5
+  vertex 3 4 5.5
+  vertex 8 4 5.5
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 3 0 5.5
+  vertex 8 4 5.5
+  vertex 8 0 5.5
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 3 0 8.5
+  vertex 8 0 8.5
+  vertex 8 4 8.5
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 3 0 8.5
+  vertex 8 4 8.5
+  vertex 3 4 8.5
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 3 0 5.5
+  vertex 8 0 5.5
+  vertex 8 0 8.5
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 3 0 5.5
+  vertex 8 0 8.5
+  vertex 3 0 8.5
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 3 4 5.5
+  vertex 3 4 8.5
+  vertex 8 4 8.5
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 3 4 5.5
+  vertex 8 4 8.5
+  vertex 8 4 5.5
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 3 0 5.5
+  vertex 3 0 8.5
+  vertex 3 4 8.5
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 3 0 5.5
+  vertex 3 4 8.5
+  vertex 3 4 5.5
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 8 0 5.5
+  vertex 8 4 5.5
+  vertex 8 4 8.5
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 8 0 5.5
+  vertex 8 4 8.5
+  vertex 8 0 8.5
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 13 0 3
+  vertex 13 4 3
+  vertex 16 4 3
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 13 0 3
+  vertex 16 4 3
+  vertex 16 0 3
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 13 0 14
+  vertex 16 0 14
+  vertex 16 4 14
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 13 0 14
+  vertex 16 4 14
+  vertex 13 4 14
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 13 0 3
+  vertex 16 0 3
+  vertex 16 0 14
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 13 0 3
+  vertex 16 0 14
+  vertex 13 0 14
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 13 4 3
+  vertex 13 4 14
+  vertex 16 4 14
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 13 4 3
+  vertex 16 4 14
+  vertex 16 4 3
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 13 0 3
+  vertex 13 0 14
+  vertex 13 4 14
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 13 0 3
+  vertex 13 4 14
+  vertex 13 4 3
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 16 0 3
+  vertex 16 4 3
+  vertex 16 4 14
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 16 0 3
+  vertex 16 4 14
+  vertex 16 0 14
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 21 0 3
+  vertex 21 4 3
+  vertex 24 4 3
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 21 0 3
+  vertex 24 4 3
+  vertex 24 0 3
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 21 0 14
+  vertex 24 0 14
+  vertex 24 4 14
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 21 0 14
+  vertex 24 4 14
+  vertex 21 4 14
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 21 0 3
+  vertex 24 0 3
+  vertex 24 0 14
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 21 0 3
+  vertex 24 0 14
+  vertex 21 0 14
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 21 4 3
+  vertex 21 4 14
+  vertex 24 4 14
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 21 4 3
+  vertex 24 4 14
+  vertex 24 4 3
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 21 0 3
+  vertex 21 0 14
+  vertex 21 4 14
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 21 0 3
+  vertex 21 4 14
+  vertex 21 4 3
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 24 0 3
+  vertex 24 4 3
+  vertex 24 4 14
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 24 0 3
+  vertex 24 4 14
+  vertex 24 0 14
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 13 0 0
+  vertex 13 4 0
+  vertex 24 4 0
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 13 0 0
+  vertex 24 4 0
+  vertex 24 0 0
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 13 0 3
+  vertex 24 0 3
+  vertex 24 4 3
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 13 0 3
+  vertex 24 4 3
+  vertex 13 4 3
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 13 0 0
+  vertex 24 0 0
+  vertex 24 0 3
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 13 0 0
+  vertex 24 0 3
+  vertex 13 0 3
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 13 4 0
+  vertex 13 4 3
+  vertex 24 4 3
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 13 4 0
+  vertex 24 4 3
+  vertex 24 4 0
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 13 0 0
+  vertex 13 0 3
+  vertex 13 4 3
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 13 0 0
+  vertex 13 4 3
+  vertex 13 4 0
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 24 0 0
+  vertex 24 4 0
+  vertex 24 4 3
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 24 0 0
+  vertex 24 4 3
+  vertex 24 0 3
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 9.5 0.5 14
+  vertex 9.5 3.5 14
+  vertex 14.5 3.5 14
+ endloop
+endfacet
+facet normal 0 0 -1
+ outer loop
+  vertex 9.5 0.5 14
+  vertex 14.5 3.5 14
+  vertex 14.5 0.5 14
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 9.5 0.5 15.5
+  vertex 14.5 0.5 15.5
+  vertex 14.5 3.5 15.5
+ endloop
+endfacet
+facet normal 0 0 1
+ outer loop
+  vertex 9.5 0.5 15.5
+  vertex 14.5 3.5 15.5
+  vertex 9.5 3.5 15.5
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 9.5 0.5 14
+  vertex 14.5 0.5 14
+  vertex 14.5 0.5 15.5
+ endloop
+endfacet
+facet normal 0 -1 0
+ outer loop
+  vertex 9.5 0.5 14
+  vertex 14.5 0.5 15.5
+  vertex 9.5 0.5 15.5
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 9.5 3.5 14
+  vertex 9.5 3.5 15.5
+  vertex 14.5 3.5 15.5
+ endloop
+endfacet
+facet normal 0 1 0
+ outer loop
+  vertex 9.5 3.5 14
+  vertex 14.5 3.5 15.5
+  vertex 14.5 3.5 14
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 9.5 0.5 14
+  vertex 9.5 0.5 15.5
+  vertex 9.5 3.5 15.5
+ endloop
+endfacet
+facet normal -1 0 0
+ outer loop
+  vertex 9.5 0.5 14
+  vertex 9.5 3.5 15.5
+  vertex 9.5 3.5 14
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 14.5 0.5 14
+  vertex 14.5 3.5 14
+  vertex 14.5 3.5 15.5
+ endloop
+endfacet
+facet normal 1 0 0
+ outer loop
+  vertex 14.5 0.5 14
+  vertex 14.5 3.5 15.5
+  vertex 14.5 0.5 15.5
+ endloop
+endfacet
+endsolid hidayat_monogram
+```
+
+</details>
+
+<!-- PLAYGROUND:END -->
+
 <img src="assets/divider.svg" width="100%"/>
 
 <img src="assets/section-06.svg" width="100%" alt="06 Connect"/>

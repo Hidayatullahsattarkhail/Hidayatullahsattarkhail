@@ -4,6 +4,8 @@ on:
   push:
     branches: [main]
     paths: ["projects.json", "scripts/**"]
+  schedule:
+    - cron: "7 19 * * *"   # daily, 00:07 Pakistan time: new Bug Sweeper board
   workflow_dispatch:
 
 permissions:
@@ -24,5 +26,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets README.md
-          git diff --cached --quiet || git commit -m "chore: rebuild profile assets"
+          git diff --cached --quiet || git commit -m "chore: rebuild profile assets and daily board"
           git push

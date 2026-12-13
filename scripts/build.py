@@ -8,7 +8,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 
-import hero, cards, extras, board  # noqa: E402
+import hero, cards, extras, board, playground  # noqa: E402
 
 A = os.path.join(ROOT, "assets")
 os.makedirs(A, exist_ok=True)
@@ -79,4 +79,5 @@ readme = open(rp, encoding="utf-8").read()
 new = re.sub(r"(<!-- PROJECTS:START -->).*?(<!-- PROJECTS:END -->)",
              lambda m: m.group(1) + "\n\n" + block + "\n\n" + m.group(2), readme, flags=re.S)
 open(rp, "w", encoding="utf-8").write(new)
+playground.render()
 print(f"built {len(os.listdir(A))} assets, {len(feat)} cards, {len(P)} projects")
