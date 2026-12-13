@@ -17,8 +17,9 @@ def highlights(projects):
     building = sum(p["status"] == "in-progress" for p in projects)
     live = sum(1 for p in projects if "hf.space" in (p.get("link") or "") or "huggingface.co/spaces" in (p.get("link") or ""))
     research = sum("RESEARCH" in p.get("kicker", "") for p in projects)
-    cells = [(live, "live AI demos", "00f5ff"), (research, "research project", "7b2fff"),
-             (shipped, "projects shipped", "00ff88"), (building, "in progress", "ffb020")]
+    cells = [(live, "live AI demos", "00f5ff"), (shipped, "projects shipped", "00ff88"), (building, "in progress", "ffb020")]
+    if research > 1:
+        cells.insert(1, (research, "research projects", "7b2fff"))
     badges = "\n".join(f'  <img src="https://img.shields.io/badge/{n}-{label.replace(" ", "_")}-{c}?style=for-the-badge&labelColor=0a0f1e"/>' for n, label, c in cells)
     return f'<p align="center">\n{badges}\n</p>'
 

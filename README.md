@@ -29,7 +29,6 @@
 <!-- HIGHLIGHTS:START -->
 <p align="center">
   <img src="https://img.shields.io/badge/2-live_AI_demos-00f5ff?style=for-the-badge&labelColor=0a0f1e"/>
-  <img src="https://img.shields.io/badge/1-research_project-7b2fff?style=for-the-badge&labelColor=0a0f1e"/>
   <img src="https://img.shields.io/badge/7-projects_shipped-00ff88?style=for-the-badge&labelColor=0a0f1e"/>
   <img src="https://img.shields.io/badge/3-in_progress-ffb020?style=for-the-badge&labelColor=0a0f1e"/>
 </p>
@@ -48,7 +47,7 @@
 <img src="assets/section-02.svg" width="100%" alt="02 Experience"/>
 
 <p align="center">
-  <img src="assets/experience.svg" width="100%" alt="Experience: AI Research Intern at Sino-Pak Center for AI, Website Developer at DesignClinicpk, Graphic Design Intern at ASET; leadership at Hult Prize, IEEE Student Branch, Volleyball Society, PAMUN and Sports Society"/>
+  <img src="assets/experience.svg" width="100%" alt="Experience: AI Research Intern at Sino-Pak Center for AI, Website Developer at DesignClinicpk, Graphic Design Intern at ASET; leadership at Hult Prize, IEEE Student Branch, Volleyball Society and PAMUN"/>
 </p>
 
 <img src="assets/divider.svg" width="100%"/>
