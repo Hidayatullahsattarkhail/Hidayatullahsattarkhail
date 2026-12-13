@@ -98,7 +98,35 @@
 
 <img src="assets/divider.svg" width="100%"/>
 
-<img src="assets/section-05.svg" width="100%" alt="05 Connect"/>
+<img src="assets/section-05.svg" width="100%" alt="05 Arcade"/>
+
+<!-- GAME:START -->
+
+<p align="center">
+  <img src="assets/game-board.svg" width="100%" alt="Rock Paper Scissors scoreboard: humans vs Hidayat's AI"/>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Hidayatullahsattarkhail/Hidayatullahsattarkhail/issues/new?title=rps%7Crock&body=Just+click+the+green+%22Create%22+button+below+to+throw+rock.+The+AI+answers+in+about+a+minute+%F0%9F%A4%96"><img src="assets/game-btn-rock.svg" width="30%" alt="Play rock"/></a>
+  <a href="https://github.com/Hidayatullahsattarkhail/Hidayatullahsattarkhail/issues/new?title=rps%7Cpaper&body=Just+click+the+green+%22Create%22+button+below+to+throw+paper.+The+AI+answers+in+about+a+minute+%F0%9F%A4%96"><img src="assets/game-btn-paper.svg" width="30%" alt="Play paper"/></a>
+  <a href="https://github.com/Hidayatullahsattarkhail/Hidayatullahsattarkhail/issues/new?title=rps%7Cscissors&body=Just+click+the+green+%22Create%22+button+below+to+throw+scissors.+The+AI+answers+in+about+a+minute+%F0%9F%A4%96"><img src="assets/game-btn-scissors.svg" width="30%" alt="Play scissors"/></a>
+</p>
+
+<p align="center"><sub>Pick a move, then press <b>Create</b> on the page that opens. A GitHub Action plays the AI's move, replies with the result and updates this scoreboard. Needs a GitHub account.</sub></p>
+
+<details>
+<summary><b>🏆 Leaderboard</b></summary>
+<br/>
+
+_No champions yet. The leaderboard is waiting for you._
+
+</details>
+
+<!-- GAME:END -->
+
+<img src="assets/divider.svg" width="100%"/>
+
+<img src="assets/section-06.svg" width="100%" alt="06 Connect"/>
 
 <p align="center">
   <img src="https://img.shields.io/badge/🔬_Research-Medical_AI_Collaboration-00f5ff?style=for-the-badge&labelColor=0a0f1e"/>
