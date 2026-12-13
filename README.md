@@ -23,13 +23,13 @@
 
 <p align="center">
   <b>AI engineer and BS Artificial Intelligence student at PAF-IAST</b>, focused on medical imaging and applied deep learning.<br/>
-  AI Research Intern at the Sino-Pak Center for AI · two live AI demos on Hugging Face · open to internships, research and freelance · Pakistan (UTC+5)
+  AI Research Intern at the Sino-Pak Center for AI · 3 live demos incl. PactFlow PK (BASECAMP 2026) · open to internships, research and freelance · Pakistan (UTC+5)
 </p>
 
 <!-- HIGHLIGHTS:START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/2-live_AI_demos-00f5ff?style=for-the-badge&labelColor=0a0f1e"/>
-  <img src="https://img.shields.io/badge/7-projects_shipped-00ff88?style=for-the-badge&labelColor=0a0f1e"/>
+  <img src="https://img.shields.io/badge/3-live_demos-00f5ff?style=for-the-badge&labelColor=0a0f1e"/>
+  <img src="https://img.shields.io/badge/8-projects_shipped-00ff88?style=for-the-badge&labelColor=0a0f1e"/>
   <img src="https://img.shields.io/badge/3-in_progress-ffb020?style=for-the-badge&labelColor=0a0f1e"/>
 </p>
 <!-- HIGHLIGHTS:END -->
@@ -76,10 +76,11 @@
 <img src="assets/sub-shipped.svg" width="100%" alt="Shipped and live"/>
 
 <p align="center">
+  <a href="https://pactflow-pk.vercel.app"><img src="assets/card-pactflow-pk.svg" width="49%" alt="PactFlow PK"/></a>
   <a href="https://huggingface.co/spaces/hidayatullah099/sctrel-mri-to-ct"><img src="assets/card-sctrel.svg" width="49%" alt="SCTREL: MRI → Synthetic CT"/></a>
-  <a href="https://hidayatullah099-pneumonia-xray-classifier.hf.space"><img src="assets/card-pneumoscan.svg" width="49%" alt="PneumoScan"/></a>
 </p>
 <p align="center">
+  <a href="https://hidayatullah099-pneumonia-xray-classifier.hf.space"><img src="assets/card-pneumoscan.svg" width="49%" alt="PneumoScan"/></a>
   <a href="https://github.com/Hidayatullahsattarkhail/AI-Smart-Gesture-Mirror"><img src="assets/card-gesture-mirror.svg" width="49%" alt="AI Smart Gesture Mirror"/></a>
 </p>
 

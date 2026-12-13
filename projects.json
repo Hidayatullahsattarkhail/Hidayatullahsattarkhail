@@ -2,84 +2,224 @@
   "_help": "Edit this file to manage your projects. status: shipped | in-progress | next. featured: true makes a big animated card. visual: sctrel | pneumo | social | os | mirror | notify | generic. colors: cyan | violet | pink | green | amber | red. Push the change and the 'Build profile assets' action redraws the cards and the project board.",
   "projects": [
     {
-      "slug": "sctrel", "status": "shipped", "featured": true, "visual": "sctrel",
-      "title": "SCTREL: MRI → Synthetic CT", "kicker": "RESEARCH · MEDICAL IMAGING", "badge": "LIVE DEMO",
-      "accent": "cyan", "accent2": "violet",
-      "lines": ["Turns 3D MRI into synthetic CT in Hounsfield units, trained with a",
-                "registration-reliability-weighted loss on SynthRAD2025."],
-      "tags": ["PyTorch", "U-Net++", "ResNet-34", "NIfTI", "HF Spaces"],
+      "slug": "pactflow-pk",
+      "status": "shipped",
+      "featured": true,
+      "visual": "pactflow",
+      "title": "PactFlow PK",
+      "kicker": "BLOCKCHAIN · AI · HACKATHON",
+      "badge": "LIVE DEMO",
+      "accent": "green",
+      "accent2": "cyan",
+      "lines": [
+        "AI-verified milestone escrow on Avalanche: Gemini checks the PR,",
+        "Face ID releases the payment. No wallets. Built at BASECAMP 2026."
+      ],
+      "tags": [
+        "Solidity",
+        "Next.js",
+        "Gemini",
+        "WebAuthn",
+        "Avalanche"
+      ],
+      "link": "https://pactflow-pk.vercel.app",
+      "repo": "https://github.com/Hidayatullahsattarkhail/pactflow-pk"
+    },
+    {
+      "slug": "sctrel",
+      "status": "shipped",
+      "featured": true,
+      "visual": "sctrel",
+      "title": "SCTREL: MRI → Synthetic CT",
+      "kicker": "RESEARCH · MEDICAL IMAGING",
+      "badge": "LIVE DEMO",
+      "accent": "cyan",
+      "accent2": "violet",
+      "lines": [
+        "Turns 3D MRI into synthetic CT in Hounsfield units, trained with a",
+        "registration-reliability-weighted loss on SynthRAD2025."
+      ],
+      "tags": [
+        "PyTorch",
+        "U-Net++",
+        "ResNet-34",
+        "NIfTI",
+        "HF Spaces"
+      ],
       "link": "https://huggingface.co/spaces/hidayatullah099/sctrel-mri-to-ct",
       "repo": "https://github.com/Hidayatullahsattarkhail/sctrel-website"
     },
     {
-      "slug": "pneumoscan", "status": "shipped", "featured": true, "visual": "pneumo",
-      "title": "PneumoScan", "kicker": "DEEP LEARNING · EXPLAINABLE AI", "badge": "LIVE DEMO",
-      "accent": "green", "accent2": "red",
-      "lines": ["Chest X-ray pneumonia detection with DenseNet121, Grad-CAM",
-                "heatmaps, MLflow tracking, PDF reports and a FastAPI server."],
-      "tags": ["PyTorch", "DenseNet121", "Grad-CAM", "FastAPI", "MLflow"],
+      "slug": "pneumoscan",
+      "status": "shipped",
+      "featured": true,
+      "visual": "pneumo",
+      "title": "PneumoScan",
+      "kicker": "DEEP LEARNING · EXPLAINABLE AI",
+      "badge": "LIVE DEMO",
+      "accent": "green",
+      "accent2": "red",
+      "lines": [
+        "Chest X-ray pneumonia detection with DenseNet121, Grad-CAM",
+        "heatmaps, MLflow tracking, PDF reports and a FastAPI server."
+      ],
+      "tags": [
+        "PyTorch",
+        "DenseNet121",
+        "Grad-CAM",
+        "FastAPI",
+        "MLflow"
+      ],
       "link": "https://hidayatullah099-pneumonia-xray-classifier.hf.space",
       "repo": "https://github.com/Hidayatullahsattarkhail/chest-xray-pneumonia-classifier"
     },
     {
-      "slug": "gesture-mirror", "status": "shipped", "featured": true, "visual": "mirror",
-      "title": "AI Smart Gesture Mirror", "kicker": "COMPUTER VISION · VOICE AI", "badge": "SHIPPED",
-      "accent": "cyan", "accent2": "pink",
-      "lines": ["A smart mirror you control with hand gestures and your voice:",
-                "pinch-to-drag widgets, virtual cursor and live info panels."],
-      "tags": ["Python", "OpenCV", "MediaPipe", "Speech"],
+      "slug": "gesture-mirror",
+      "status": "shipped",
+      "featured": true,
+      "visual": "mirror",
+      "title": "AI Smart Gesture Mirror",
+      "kicker": "COMPUTER VISION · VOICE AI",
+      "badge": "SHIPPED",
+      "accent": "cyan",
+      "accent2": "pink",
+      "lines": [
+        "A smart mirror you control with hand gestures and your voice:",
+        "pinch-to-drag widgets, virtual cursor and live info panels."
+      ],
+      "tags": [
+        "Python",
+        "OpenCV",
+        "MediaPipe",
+        "Speech"
+      ],
       "link": "https://github.com/Hidayatullahsattarkhail/AI-Smart-Gesture-Mirror"
     },
     {
-      "slug": "social-manager", "status": "in-progress", "featured": true, "visual": "social",
-      "title": "Social Manager", "kicker": "FULL-STACK · SELF-HOSTED", "badge": "IN DEVELOPMENT",
-      "accent": "pink", "accent2": "violet",
-      "lines": ["Facebook + Instagram calendar, bulk scheduling, unified inbox and",
-                "compliant comment-to-DM automation with analytics."],
-      "tags": ["TypeScript", "Fastify", "Prisma", "React 19", "Docker"],
+      "slug": "social-manager",
+      "status": "in-progress",
+      "featured": true,
+      "visual": "social",
+      "title": "Social Manager",
+      "kicker": "FULL-STACK · SELF-HOSTED",
+      "badge": "IN DEVELOPMENT",
+      "accent": "pink",
+      "accent2": "violet",
+      "lines": [
+        "Facebook + Instagram calendar, bulk scheduling, unified inbox and",
+        "compliant comment-to-DM automation with analytics."
+      ],
+      "tags": [
+        "TypeScript",
+        "Fastify",
+        "Prisma",
+        "React 19",
+        "Docker"
+      ],
       "link": ""
     },
     {
-      "slug": "os-visualizer", "status": "in-progress", "featured": true, "visual": "os",
-      "title": "OS Algorithm Visualizer", "kicker": "EDUCATION · WEB APP", "badge": "CODE COMING SOON",
-      "accent": "amber", "accent2": "cyan",
-      "lines": ["CPU, memory and disk scheduling algorithms brought to life with",
-                "real-time Gantt charts and AI-powered recommendations."],
-      "tags": ["Python", "Flask", "JavaScript"],
+      "slug": "os-visualizer",
+      "status": "in-progress",
+      "featured": true,
+      "visual": "os",
+      "title": "OS Algorithm Visualizer",
+      "kicker": "EDUCATION · WEB APP",
+      "badge": "CODE COMING SOON",
+      "accent": "amber",
+      "accent2": "cyan",
+      "lines": [
+        "CPU, memory and disk scheduling algorithms brought to life with",
+        "real-time Gantt charts and AI-powered recommendations."
+      ],
+      "tags": [
+        "Python",
+        "Flask",
+        "JavaScript"
+      ],
       "link": "https://github.com/Hidayatullahsattarkhail/os-algorithm-visualizer"
     },
     {
-      "slug": "notify", "status": "in-progress", "featured": true, "visual": "notify",
-      "title": "Notify: AI Learning Platform", "kicker": "LLM APPS · EDTECH", "badge": "IN PROGRESS",
-      "accent": "amber", "accent2": "pink",
-      "lines": ["Turns any content into Cornell Notes, then uses the Feynman",
-                "technique to find gaps and ask targeted questions."],
-      "tags": ["React", "FastAPI", "PostgreSQL", "GPT-4", "Gemini"],
+      "slug": "notify",
+      "status": "in-progress",
+      "featured": true,
+      "visual": "notify",
+      "title": "Notify: AI Learning Platform",
+      "kicker": "LLM APPS · EDTECH",
+      "badge": "IN PROGRESS",
+      "accent": "amber",
+      "accent2": "pink",
+      "lines": [
+        "Turns any content into Cornell Notes, then uses the Feynman",
+        "technique to find gaps and ask targeted questions."
+      ],
+      "tags": [
+        "React",
+        "FastAPI",
+        "PostgreSQL",
+        "GPT-4",
+        "Gemini"
+      ],
       "link": ""
     },
     {
-      "slug": "university-management", "status": "shipped", "featured": false,
-      "title": "University Management System", "short": "Students, exams, fees & transport", "tags": ["Python", "Flask"],
+      "slug": "university-management",
+      "status": "shipped",
+      "featured": false,
+      "title": "University Management System",
+      "short": "Students, exams, fees & transport",
+      "tags": [
+        "Python",
+        "Flask"
+      ],
       "link": "https://github.com/Hidayatullahsattarkhail/University-Management-System"
     },
     {
-      "slug": "portfolio", "status": "shipped", "featured": false,
-      "title": "Personal Portfolio", "short": "sattarkhail.netlify.app", "tags": ["React", "TypeScript", "shadcn/ui"],
+      "slug": "portfolio",
+      "status": "shipped",
+      "featured": false,
+      "title": "Personal Portfolio",
+      "short": "sattarkhail.netlify.app",
+      "tags": [
+        "React",
+        "TypeScript",
+        "shadcn/ui"
+      ],
       "link": "https://sattarkhail.netlify.app/"
     },
     {
-      "slug": "pastel-society", "status": "shipped", "featured": false,
-      "title": "Pastel Society of Pakistan", "short": "Client site for Dr. Naveed Khan", "tags": ["React", "Vite", "Tailwind"],
+      "slug": "pastel-society",
+      "status": "shipped",
+      "featured": false,
+      "title": "Pastel Society of Pakistan",
+      "short": "Client site for Dr. Naveed Khan",
+      "tags": [
+        "React",
+        "Vite",
+        "Tailwind"
+      ],
       "link": ""
     },
     {
-      "slug": "snake-game", "status": "shipped", "featured": false,
-      "title": "Snake Game", "short": "Classic console arcade game", "tags": ["C++"],
+      "slug": "snake-game",
+      "status": "shipped",
+      "featured": false,
+      "title": "Snake Game",
+      "short": "Classic console arcade game",
+      "tags": [
+        "C++"
+      ],
       "link": "https://github.com/Hidayatullahsattarkhail/snake-game"
     },
     {
-      "slug": "clinic-management", "status": "next", "featured": false,
-      "title": "Clinic Management System", "short": "Repo created, build starting", "tags": ["Planned"],
+      "slug": "clinic-management",
+      "status": "next",
+      "featured": false,
+      "title": "Clinic Management System",
+      "short": "Repo created, build starting",
+      "tags": [
+        "Planned"
+      ],
       "link": "https://github.com/Hidayatullahsattarkhail/clinic-management-system"
     }
   ]

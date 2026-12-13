@@ -301,6 +301,32 @@ def vis_notify():
 
 
 
+def vis_pactflow():
+    """Escrow shield: coin drops into a locked vault, AI check passes, Face ID releases it."""
+    E, M = "#10b981", "#34d399"
+    out = []
+    # shield vault
+    out.append(f'<g transform="translate(150 112)"><path d="M0,-78 L62,-54 L62,8 C62,48 32,70 0,84 C-32,70 -62,48 -62,8 L-62,-54 Z" fill="#0b1f17" stroke="{E}" stroke-width="3" filter="url(#gl)"/>'
+               f'<rect x="-22" y="-8" width="44" height="36" rx="7" fill="none" stroke="{M}" stroke-width="3"/>'
+               f'<path d="M-13,-8 v-12 a13,13 0 0 1 26,0 v12" fill="none" stroke="{M}" stroke-width="3"><animate attributeName="d" values="M-13,-8 v-12 a13,13 0 0 1 26,0 v12;M-13,-8 v-12 a13,13 0 0 1 26,0 v12;M-13,-8 v-22 a13,13 0 0 1 26,0 v6;M-13,-8 v-12 a13,13 0 0 1 26,0 v12" keyTimes="0;.62;.75;1" dur="6s" repeatCount="indefinite"/></path>'
+               f'<circle cx="0" cy="10" r="4" fill="{M}"/></g>')
+    # coin falling into the vault
+    out.append(f'<g filter="url(#gl)"><circle cx="150" r="11" fill="{AMBER}"><animate attributeName="cy" values="-10;-10;112;112" keyTimes="0;.05;.28;1" dur="6s" repeatCount="indefinite"/>'
+               f'<animate attributeName="opacity" values="1;1;1;0;0" keyTimes="0;.05;.28;.3;1" dur="6s" repeatCount="indefinite"/></circle></g>')
+    # steps
+    steps = [("🔐", "Passkey sign-in"), ("🤖", "AI checks the PR"), ("✅", "Score 100/100 · PASS"), ("💸", "Face ID release")]
+    for i, (ic, t) in enumerate(steps):
+        y = 46 + i * 38
+        a = 0.15 + i * 0.17
+        out.append(f'<g opacity=".25"><animate attributeName="opacity" values=".25;.25;1;1;.25" keyTimes="0;{a:.2f};{a+.06:.2f};.95;1" dur="6s" repeatCount="indefinite"/>'
+                   f'<rect x="270" y="{y-20}" width="300" height="30" rx="15" fill="#0b1f17" stroke="{E}" stroke-opacity=".6"/>'
+                   f'<text x="286" y="{y}" font-family="{SANS}" font-size="14" fill="{TEXT}">{ic}  {t}</text></g>')
+    # released coin flies out
+    out.append(f'<g filter="url(#gl)"><circle r="9" fill="{AMBER}" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.8;.82;.97;1" dur="6s" repeatCount="indefinite"/>'
+               f'<animateMotion dur="6s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;.8;.97;1" calcMode="linear" path="M150,112 C220,30 480,20 590,186"/></circle></g>')
+    return "".join(out)
+
+
 def vis_generic():
     """Rotating wireframe cube with a code glyph, for any new project."""
     import math
@@ -318,7 +344,7 @@ def vis_generic():
     return "".join(out)
 
 
-VIS = {"sctrel": vis_sctrel, "pneumo": vis_pneumo, "social": vis_social, "os": vis_os,
+VIS = {"pactflow": vis_pactflow, "sctrel": vis_sctrel, "pneumo": vis_pneumo, "social": vis_social, "os": vis_os,
        "mirror": vis_mirror, "notify": vis_notify, "generic": vis_generic}
 COL = {"cyan": CYAN, "violet": VIOLET, "pink": PINK, "green": GREEN, "amber": AMBER, "red": "#ff5a5a"}
 
