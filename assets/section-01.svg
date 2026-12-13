@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="92" viewBox="0 0 1280 92" fill="none" >
+<defs>
+  <linearGradient id="tg" x1="0" x2="1"><stop offset="0" stop-color="#00f5ff"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+  <linearGradient id="ln" gradientUnits="userSpaceOnUse" x1="300" y1="0" x2="1270" y2="0"><stop offset="0" stop-color="#00f5ff"/><stop offset="1" stop-color="#00f5ff" stop-opacity="0"/></linearGradient>
+  <style>
+    .gl1 { animation: g1 5s steps(1) infinite } .gl2 { animation: g2 5s steps(1) infinite }
+    @keyframes g1 { 0%,88%,100% { transform: translate(0,0); opacity:0 } 90% { transform: translate(-4px,1px); opacity:.8 } 94% { transform: translate(3px,-1px); opacity:.8 } }
+    @keyframes g2 { 0%,88%,100% { transform: translate(0,0); opacity:0 } 91% { transform: translate(4px,-1px); opacity:.8 } 95% { transform: translate(-3px,1px); opacity:.8 } }
+    .dot { animation: dot 2.4s ease-in-out infinite } @keyframes dot { 0%,100% { opacity:.3 } 50% { opacity:1 } }
+  </style>
+</defs>
+<text x="8" y="52" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="18" fill="#00f5ff" fill-opacity=".8">01</text>
+<text class="gl1" x="52" y="54" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="3" fill="#ff2bd6">WHOAMI</text>
+<text class="gl2" x="52" y="54" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="3" fill="#00f5ff">WHOAMI</text>
+<text x="52" y="54" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="3" fill="url(#tg)">WHOAMI</text>
+<text x="54" y="80" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="14" fill="#8b9bb4">// the human behind the commits</text>
+<line x1="244" y1="42" x2="1270" y2="42" stroke="url(#ln)" stroke-width="2">
+  <animate attributeName="x2" values="244;1270;1270" keyTimes="0;.4;1" dur="4s" repeatCount="indefinite"/></line>
+<circle class="dot" cx="244" cy="42" r="5" fill="#00f5ff"/>
+</svg>

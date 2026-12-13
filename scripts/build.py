@@ -1,0 +1,81 @@
+"""Rebuild every profile SVG and the README projects section from projects.json.
+
+Run from the repo root:  python scripts/build.py
+"""
+import json, os, re, sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+sys.path.insert(0, HERE)
+
+import hero, cards, extras, board  # noqa: E402
+
+A = os.path.join(ROOT, "assets")
+os.makedirs(A, exist_ok=True)
+data = json.load(open(os.path.join(ROOT, "projects.json"), encoding="utf-8"))
+P = data["projects"]
+
+# static art
+open(f"{A}/hero.svg", "w", encoding="utf-8").write(hero.build())
+open(f"{A}/terminal.svg", "w", encoding="utf-8").write(extras.terminal())
+open(f"{A}/tech-orbit.svg", "w", encoding="utf-8").write(extras.tech_orbit())
+open(f"{A}/divider.svg", "w", encoding="utf-8").write(extras.ecg())
+open(f"{A}/footer.svg", "w", encoding="utf-8").write(extras.footer())
+for num, t, s, c in [("01", "WHOAMI", "// the human behind the commits", extras.CYAN),
+                     ("02", "FEATURED WORK", "// research, products and experiments", extras.PINK),
+                     ("03", "TECH UNIVERSE", "// tools orbiting my daily work", extras.VIOLET),
+                     ("04", "GITHUB ANALYTICS", "// live numbers, auto-updated", extras.GREEN),
+                     ("05", "CONNECT", "// research, internships and freelance", extras.AMBER)]:
+    open(f"{A}/section-{num}.svg", "w", encoding="utf-8").write(extras.section(num, t, s, c))
+
+# data-driven art: remove stale cards, then redraw
+for fn in os.listdir(A):
+    if fn.startswith("card-"):
+        os.remove(os.path.join(A, fn))
+cards.build_cards(P, A)
+open(f"{A}/project-board.svg", "w", encoding="utf-8").write(board.board(P))
+
+
+# README projects section
+def link(p):
+    return p.get("link") or p.get("repo") or "https://github.com/Hidayatullahsattarkhail"
+
+
+def card_rows(items):
+    rows = []
+    for i in range(0, len(items), 2):
+        pair = items[i:i + 2]
+        imgs = "\n".join(f'  <a href="{link(p)}"><img src="assets/card-{p["slug"]}.svg" width="49%" alt="{p["title"]}"/></a>' for p in pair)
+        rows.append(f'<p align="center">\n{imgs}\n</p>')
+    return "\n".join(rows)
+
+
+feat = [p for p in P if p.get("featured")]
+shipped = [p for p in feat if p["status"] == "shipped"]
+building = [p for p in feat if p["status"] == "in-progress"]
+nextup = [p for p in feat if p["status"] == "next"]
+others = [p for p in P if not p.get("featured")]
+
+parts = []
+if shipped:
+    parts.append("### 🟢 Shipped & live\n\n" + card_rows(shipped))
+if building:
+    parts.append("### 🛠️ Currently building\n\n" + card_rows(building))
+if nextup:
+    parts.append("### 🧭 Coming next\n\n" + card_rows(nextup))
+parts.append('### 🗂️ Project board\n\n<p align="center"><img src="assets/project-board.svg" width="100%" alt="Project board: shipped, in progress, coming next"/></p>')
+if others:
+    icon = {"shipped": "🟢", "in-progress": "🛠️", "next": "🧭"}
+    rows = "\n".join(
+        f'| {icon.get(p["status"], "")} | ' + (f'[{p["title"]}]({p["link"]})' if p.get("link") else f'**{p["title"]}**')
+        + f' | {p.get("short", "")} | ' + " ".join(f"`{t}`" for t in p.get("tags", [])) + " |"
+        for p in others)
+    parts.append("<details>\n<summary><b>📦 More projects & client work</b></summary>\n<br/>\n\n| | Project | What it is | Stack |\n|:-:|:--|:--|:--|\n" + rows + "\n\n</details>")
+
+block = "\n\n".join(parts)
+rp = os.path.join(ROOT, "README.md")
+readme = open(rp, encoding="utf-8").read()
+new = re.sub(r"(<!-- PROJECTS:START -->).*?(<!-- PROJECTS:END -->)",
+             lambda m: m.group(1) + "\n\n" + block + "\n\n" + m.group(2), readme, flags=re.S)
+open(rp, "w", encoding="utf-8").write(new)
+print(f"built {len(os.listdir(A))} assets, {len(feat)} cards, {len(P)} projects")
