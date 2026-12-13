@@ -123,11 +123,11 @@
 <!-- RECENT:START -->
 | Repository | What it is | Language | Last update |
 |:--|:--|:-:|:-:|
-| [sctrel-website](https://github.com/Hidayatullahsattarkhail/sctrel-website) | SCTREL: generate synthetic CT from MRI in your browser (research demo) | `HTML` | 2026-12-11 |
-| [chest-xray-pneumonia-classifier](https://github.com/Hidayatullahsattarkhail/chest-xray-pneumonia-classifier) | AI-powered chest X-ray pneumonia classifier using DenseNet121, deployed on Hugging Face… | `Python` | 2026-06-13 |
-| [os-algorithm-visualizer](https://github.com/Hidayatullahsattarkhail/os-algorithm-visualizer) | Visualize CPU scheduling, memory allocation and disk scheduling with live Gantt charts |  | 2026-05-10 |
-| [clinic-management-system](https://github.com/Hidayatullahsattarkhail/clinic-management-system) |  |  | 2026-01-14 |
-| [Sattarkhail](https://github.com/Hidayatullahsattarkhail/Sattarkhail) | Personal AI & ML portfolio website | `TypeScript` | 2025-12-21 |
+| [sctrel-website](https://github.com/Hidayatullahsattarkhail/sctrel-website) |  | `HTML` | 2026-12-11 |
+| [chest-xray-pneumonia-classifier](https://github.com/Hidayatullahsattarkhail/chest-xray-pneumonia-classifier) | AI-powered chest X-ray pneumonia classifier using DenseNet121 transfer learning, deploy… | `TypeScript` | 2026-06-13 |
+| [os-algorithm-visualizer](https://github.com/Hidayatullahsattarkhail/os-algorithm-visualizer) | An interactive Flask-based web app to visualize CPU scheduling, memory allocation, and … |  | 2026-05-10 |
+| [clinic-management-system](https://github.com/Hidayatullahsattarkhail/clinic-management-system) | Clinic Management System Project |  | 2026-01-14 |
+| [Sattarkhail](https://github.com/Hidayatullahsattarkhail/Sattarkhail) |  | `TypeScript` | 2025-12-21 |
 
 <sub>Updated automatically every day · last refresh 2026-12-13</sub>
 <!-- RECENT:END -->
