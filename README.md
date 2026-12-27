@@ -140,7 +140,7 @@
 
 <!-- RECENT:START -->
 <p align="center">
-  <a href="https://github.com/Hidayatullahsattarkhail?tab=repositories"><img src="assets/recent.svg" width="100%" alt="Recently updated repositories: pactflow-pk, sctrel-website, chest-xray-pneumonia-classifier, os-algorithm-visualizer, clinic-management-system"/></a>
+  <a href="https://github.com/Hidayatullahsattarkhail?tab=repositories"><img src="assets/recent.svg" width="100%" alt="Recently updated repositories: cardiocheck, intent-chatbot-clinc150, pactflow-pk, sctrel-website, chest-xray-pneumonia-classifier"/></a>
 </p>
 <!-- RECENT:END -->
 
@@ -175,15 +175,15 @@ _No scores yet. Be the first name on the board._
 <img src="assets/sub-sweeper.svg" width="100%" alt="Bug Sweeper: play it right here"/>
 
 <p align="center"><sub>Click a 🟪 tile to reveal it. A number tells you how many bugs touch that tile, ✅ means none do.<br/>
-Reveal every safe tile without opening a 💥🐛. New board every day (2026-12-26). Refresh the page to start over.</sub></p>
+Reveal every safe tile without opening a 💥🐛. New board every day (2026-12-27). Refresh the page to start over.</sub></p>
 
 <table align="center">
-<tr><td align="center"><details><summary>🟪</summary>2️⃣</details></td><td align="center"><details><summary>🟪</summary>2️⃣</details></td><td align="center"><details><summary>🟪</summary>1️⃣</details></td><td align="center"><details><summary>🟪</summary>✅</details></td><td align="center"><details><summary>🟪</summary>1️⃣</details></td><td align="center"><details><summary>🟪</summary>💥🐛</details></td></tr>
-<tr><td align="center"><details><summary>🟪</summary>💥🐛</details></td><td align="center"><details><summary>🟪</summary>💥🐛</details></td><td align="center"><details><summary>🟪</summary>2️⃣</details></td><td align="center"><details><summary>🟪</summary>✅</details></td><td align="center"><details><summary>🟪</summary>1️⃣</details></td><td align="center"><details><summary>🟪</summary>1️⃣</details></td></tr>
-<tr><td align="center"><details><summary>🟪</summary>3️⃣</details></td><td align="center"><details><summary>🟪</summary>💥🐛</details></td><td align="center"><details><summary>🟪</summary>2️⃣</details></td><td align="center"><details><summary>🟪</summary>✅</details></td><td align="center"><details><summary>🟪</summary>✅</details></td><td align="center"><details><summary>🟪</summary>✅</details></td></tr>
-<tr><td align="center"><details><summary>🟪</summary>1️⃣</details></td><td align="center"><details><summary>🟪</summary>1️⃣</details></td><td align="center"><details><summary>🟪</summary>1️⃣</details></td><td align="center"><details><summary>🟪</summary>1️⃣</details></td><td align="center"><details><summary>🟪</summary>1️⃣</details></td><td align="center"><details><summary>🟪</summary>1️⃣</details></td></tr>
-<tr><td align="center"><details><summary>🟪</summary>✅</details></td><td align="center"><details><summary>🟪</summary>✅</details></td><td align="center"><details><summary>🟪</summary>✅</details></td><td align="center"><details><summary>🟪</summary>1️⃣</details></td><td align="center"><details><summary>🟪</summary>💥🐛</details></td><td align="center"><details><summary>🟪</summary>2️⃣</details></td></tr>
-<tr><td align="center"><details><summary>🟪</summary>✅</details></td><td align="center"><details><summary>🟪</summary>✅</details></td><td align="center"><details><summary>🟪</summary>✅</details></td><td align="center"><details><summary>🟪</summary>1️⃣</details></td><td align="center"><details><summary>🟪</summary>2️⃣</details></td><td align="center"><details><summary>🟪</summary>💥🐛</details></td></tr>
+<tr><td align="center"><details><summary>🟪</summary>✅</details></td><td align="center"><details><summary>🟪</summary>✅</details></td><td align="center"><details><summary>🟪</summary>1️⃣</details></td><td align="center"><details><summary>🟪</summary>2️⃣</details></td><td align="center"><details><summary>🟪</summary>💥🐛</details></td><td align="center"><details><summary>🟪</summary>1️⃣</details></td></tr>
+<tr><td align="center"><details><summary>🟪</summary>✅</details></td><td align="center"><details><summary>🟪</summary>✅</details></td><td align="center"><details><summary>🟪</summary>1️⃣</details></td><td align="center"><details><summary>🟪</summary>💥🐛</details></td><td align="center"><details><summary>🟪</summary>3️⃣</details></td><td align="center"><details><summary>🟪</summary>2️⃣</details></td></tr>
+<tr><td align="center"><details><summary>🟪</summary>✅</details></td><td align="center"><details><summary>🟪</summary>✅</details></td><td align="center"><details><summary>🟪</summary>2️⃣</details></td><td align="center"><details><summary>🟪</summary>2️⃣</details></td><td align="center"><details><summary>🟪</summary>3️⃣</details></td><td align="center"><details><summary>🟪</summary>💥🐛</details></td></tr>
+<tr><td align="center"><details><summary>🟪</summary>1️⃣</details></td><td align="center"><details><summary>🟪</summary>1️⃣</details></td><td align="center"><details><summary>🟪</summary>1️⃣</details></td><td align="center"><details><summary>🟪</summary>💥🐛</details></td><td align="center"><details><summary>🟪</summary>2️⃣</details></td><td align="center"><details><summary>🟪</summary>1️⃣</details></td></tr>
+<tr><td align="center"><details><summary>🟪</summary>💥🐛</details></td><td align="center"><details><summary>🟪</summary>1️⃣</details></td><td align="center"><details><summary>🟪</summary>1️⃣</details></td><td align="center"><details><summary>🟪</summary>1️⃣</details></td><td align="center"><details><summary>🟪</summary>2️⃣</details></td><td align="center"><details><summary>🟪</summary>1️⃣</details></td></tr>
+<tr><td align="center"><details><summary>🟪</summary>1️⃣</details></td><td align="center"><details><summary>🟪</summary>1️⃣</details></td><td align="center"><details><summary>🟪</summary>✅</details></td><td align="center"><details><summary>🟪</summary>✅</details></td><td align="center"><details><summary>🟪</summary>1️⃣</details></td><td align="center"><details><summary>🟪</summary>💥🐛</details></td></tr>
 </table>
 
 <details>
